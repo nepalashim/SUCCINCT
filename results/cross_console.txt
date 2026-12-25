@@ -1,0 +1,116 @@
+﻿
+########## C1_conv_ref  arm=conv  []
+  [conv] fold 0: MCC=0.5240 AUROC=0.8483 F1=0.7739
+  [conv] fold 1: MCC=0.5907 AUROC=0.8588 F1=0.8004
+  [conv] fold 2: MCC=0.5306 AUROC=0.8489 F1=0.7660
+  [conv] fold 3: MCC=0.5622 AUROC=0.8497 F1=0.7876
+  [conv] fold 4: MCC=0.5724 AUROC=0.8652 F1=0.7890
+  [conv] fold 5: MCC=0.5632 AUROC=0.8595 F1=0.7923
+  [conv] fold 6: MCC=0.4989 AUROC=0.8286 F1=0.7511
+  [conv] fold 7: MCC=0.5347 AUROC=0.8404 F1=0.7761
+  [conv] fold 8: MCC=0.5272 AUROC=0.8302 F1=0.7681
+  [conv] fold 9: MCC=0.5504 AUROC=0.8478 F1=0.7945
+  [conv] prior-tuned threshold = 0.7133  (oof MCC@prior 0.3608 vs 0.3325 at 0.5)
+  [conv] done in 502s  params=60,929
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## D1_conv_rec  arm=conv  [extra_neg=44518 pos_weight=auto]
+  [conv] fold 0: MCC=0.5449 AUROC=0.8594 F1=0.7525
+  [conv] fold 1: MCC=0.5705 AUROC=0.8866 F1=0.7692
+  [conv] fold 2: MCC=0.5884 AUROC=0.8769 F1=0.7600
+  [conv] fold 3: MCC=0.5309 AUROC=0.8545 F1=0.7451
+  [conv] fold 4: MCC=0.5449 AUROC=0.8677 F1=0.7494
+  [conv] fold 5: MCC=0.5887 AUROC=0.8732 F1=0.7891
+  [conv] fold 6: MCC=0.4929 AUROC=0.8494 F1=0.6993
+  [conv] fold 7: MCC=0.5010 AUROC=0.8388 F1=0.7426
+  [conv] fold 8: MCC=0.4931 AUROC=0.8531 F1=0.7446
+  [conv] fold 9: MCC=0.5490 AUROC=0.8654 F1=0.7616
+  [conv] prior-tuned threshold = 0.6701  (oof MCC@prior 0.3871 vs 0.3692 at 0.5)
+  [conv] done in 1664s  params=60,929
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## C2_incept_ref  arm=incept  []
+  [incept] fold 0: MCC=0.5861 AUROC=0.8635 F1=0.8052
+  [incept] fold 1: MCC=0.6010 AUROC=0.8718 F1=0.8021
+  [incept] fold 2: MCC=0.5122 AUROC=0.8320 F1=0.7522
+  [incept] fold 3: MCC=0.5148 AUROC=0.8439 F1=0.7588
+  [incept] fold 4: MCC=0.5792 AUROC=0.8620 F1=0.7941
+  [incept] fold 5: MCC=0.5457 AUROC=0.8577 F1=0.7677
+  [incept] fold 6: MCC=0.5090 AUROC=0.8354 F1=0.7667
+  [incept] fold 7: MCC=0.4958 AUROC=0.8246 F1=0.7484
+  [incept] fold 8: MCC=0.5213 AUROC=0.8262 F1=0.7750
+  [incept] fold 9: MCC=0.5687 AUROC=0.8627 F1=0.7947
+  [incept] prior-tuned threshold = 0.8370  (oof MCC@prior 0.3527 vs 0.3356 at 0.5)
+  [incept] done in 495s  params=176,065
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## D2_incept_rec  arm=incept  [extra_neg=44518 pos_weight=auto]
+  [incept] fold 0: MCC=0.5169 AUROC=0.8644 F1=0.7086
+  [incept] fold 1: MCC=0.5433 AUROC=0.8742 F1=0.7178
+  [incept] fold 2: MCC=0.4670 AUROC=0.8520 F1=0.6441
+  [incept] fold 3: MCC=0.4784 AUROC=0.8467 F1=0.6752
+  [incept] fold 4: MCC=0.5102 AUROC=0.8622 F1=0.6913
+  [incept] fold 5: MCC=0.5194 AUROC=0.8526 F1=0.7153
+  [incept] fold 6: MCC=0.4454 AUROC=0.8522 F1=0.6129
+  [incept] fold 7: MCC=0.4425 AUROC=0.8169 F1=0.7034
+  [incept] fold 8: MCC=0.4392 AUROC=0.8439 F1=0.6491
+  [incept] fold 9: MCC=0.4858 AUROC=0.8556 F1=0.6845
+  [incept] prior-tuned threshold = 0.4399  (oof MCC@prior 0.3656 vs 0.3588 at 0.5)
+  [incept] done in 1870s  params=176,065
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## C3_branched_ref  arm=branched  []
+  [branched] fold 0: MCC=0.5347 AUROC=0.8524 F1=0.7788
+  [branched] fold 1: MCC=0.6102 AUROC=0.8799 F1=0.8087
+  [branched] fold 2: MCC=0.5851 AUROC=0.8681 F1=0.7896
+  [branched] fold 3: MCC=0.5319 AUROC=0.8520 F1=0.7673
+  [branched] fold 4: MCC=0.6070 AUROC=0.8650 F1=0.8075
+  [branched] fold 5: MCC=0.5647 AUROC=0.8649 F1=0.7918
+  [branched] fold 6: MCC=0.5268 AUROC=0.8393 F1=0.7696
+  [branched] fold 7: MCC=0.5138 AUROC=0.8386 F1=0.7623
+  [branched] fold 8: MCC=0.5471 AUROC=0.8428 F1=0.7867
+  [branched] fold 9: MCC=0.5872 AUROC=0.8614 F1=0.8072
+  [branched] prior-tuned threshold = 0.7431  (oof MCC@prior 0.3708 vs 0.3460 at 0.5)
+  [branched] done in 905s  params=93,148
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## D3_branched_rec  arm=branched  [extra_neg=44518 pos_weight=auto]
+  [branched] fold 0: MCC=0.5588 AUROC=0.8608 F1=0.7763
+  [branched] fold 1: MCC=0.6126 AUROC=0.8926 F1=0.7964
+  [branched] fold 2: MCC=0.6027 AUROC=0.8784 F1=0.7828
+  [branched] fold 3: MCC=0.5406 AUROC=0.8580 F1=0.7534
+  [branched] fold 4: MCC=0.5719 AUROC=0.8703 F1=0.7764
+  [branched] fold 5: MCC=0.5971 AUROC=0.8744 F1=0.7939
+  [branched] fold 6: MCC=0.5096 AUROC=0.8413 F1=0.7461
+  [branched] fold 7: MCC=0.4980 AUROC=0.8441 F1=0.7254
+  [branched] fold 8: MCC=0.5435 AUROC=0.8559 F1=0.7676
+  [branched] fold 9: MCC=0.5512 AUROC=0.8662 F1=0.7730
+  [branched] prior-tuned threshold = 0.6048  (oof MCC@prior 0.3827 vs 0.3746 at 0.5)
+  [branched] done in 4065s  params=93,148
+### 10-fold CV (train+val pool)
+### Independent test set (253 pos / 2,973 neg) @ 0.5
+### Independent test set @ CV-tuned threshold
+### dbPTM1815 (external) @ 0.5
+### dbPTM1815 @ CV-tuned threshold
+
+########## cross-architecture run complete

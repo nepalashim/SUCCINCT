@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------------------
+# Manuscript. The repository is the reproducibility artefact for the paper,
+# not a copy of the paper: the Data and Code Availability statement promises
+# "every number and figure", which src/figures.py and src/tables.py deliver.
+# Everything that typesets or distributes the manuscript itself stays out.
+# ---------------------------------------------------------------------------
+paper/
+paper_ieee/
+paper_page/
+PAPER.md
+
+# Manuscript build tooling (generates and packages the .tex, not the science).
+src/make_ieee.py
+src/make_ieee_zip.py
+src/make_overleaf_zip.py
+src/dedash.py
+
+# Overleaf bundles.
+*-overleaf.zip
+
+# LaTeX build products, in case any are ever written outside paper*/.
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
+
+# ---------------------------------------------------------------------------
+# Data. 2.1 GB of ProtT5 embeddings, far past what GitHub will take.
+# Regenerate with: python src/extract_plm.py
+# ---------------------------------------------------------------------------
+data/
+
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------------------
+# Editors and OS
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
